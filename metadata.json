@@ -1,0 +1,6 @@
+{
+  "name": "Gemone Diamond Catalog",
+  "description": "Luxury editorial jewelry lookbook and influencer catalog for Gemone Diamond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

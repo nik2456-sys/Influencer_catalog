@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Bodoni Moda", Georgia, serif;
+  --font-sans: "Montserrat", sans-serif;
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-body: "Montserrat", sans-serif;
+
+  --color-primary: #735c00;
+  --color-primary-gold: #d4af37;
+  --color-primary-dark: #554300;
+  --color-primary-fixed: #ffe088;
+  --color-surface: #fbf9f8;
+  --color-surface-dim: #dcd9d9;
+  --color-surface-low: #f6f3f2;
+  --color-surface-container: #f0eded;
+  --color-surface-white: #ffffff;
+  --color-on-surface: #1b1c1c;
+  --color-on-surface-variant: #4d4635;
+  --color-outline: #7f7663;
+  --color-outline-variant: #d0c5af;
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Bodoni Moda", Georgia, serif;
+  }
+  .font-body {
+    font-family: "Montserrat", sans-serif;
+  }
+  .box-ambient-shadow {
+    box-shadow: 0 4px 20px rgba(51, 40, 0, 0.04);
+  }
+  .ambient-shadow {
+    box-shadow: 0 4px 20px rgba(51, 40, 0, 0.04);
+  }
+  .ambient-shadow-hover:hover {
+    box-shadow: 0 8px 30px rgba(51, 40, 0, 0.08);
+    transform: translateY(-3px);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #fbf9f8;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #1b1c1c;
+  background-color: #fbf9f8;
+  overflow-x: hidden;
+}
